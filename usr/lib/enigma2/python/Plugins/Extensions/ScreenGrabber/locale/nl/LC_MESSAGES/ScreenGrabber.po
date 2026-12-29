@@ -136,15 +136,6 @@ msgstr ""
 msgid "Delete"
 msgstr ""
 
-#: plugin.py:243 plugin.py:691
-#, fuzzy
-#| msgid "Grabbing Screenshot failed !!!"
-
-#: plugin.py:410 plugin.py:481 plugin.py:861
-
-#: plugin.py:458
-#, python-format
-
 #: plugin.py:461
 msgid "Grabbing Screenshot failed !!!"
 msgstr "Screenshot is mislukt !!!"

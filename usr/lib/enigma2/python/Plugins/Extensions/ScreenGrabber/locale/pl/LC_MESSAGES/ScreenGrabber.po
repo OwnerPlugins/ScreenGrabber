@@ -21,7 +21,7 @@ msgid "BMP"
 msgstr ""
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 msgid "Bicubic picture resize:"
 msgstr "Dwusześcienna zmiana rozmiaru obrazu:"
