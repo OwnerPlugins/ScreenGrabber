@@ -164,13 +164,6 @@ msgstr ""
 msgid "600*337"
 msgstr ""
 
-#: plugin.py:273
-#, fuzzy
-#| msgid ""
-#| "Sorry, your device for screenshots is not writeable.\n"
-#| "\n"
-#| "Please choose another one."
-
 #: plugin.py:422
 msgid "Preview"
 msgstr ""
@@ -186,9 +179,6 @@ msgstr ""
 #: plugin.py:425
 msgid "Back"
 msgstr ""
-
-#: plugin.py:680
-#, python-format
 
 #: plugin.py:683
 msgid "Grabbing Screenshot failed !!!"

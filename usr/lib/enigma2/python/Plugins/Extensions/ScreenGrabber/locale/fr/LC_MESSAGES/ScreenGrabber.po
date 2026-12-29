@@ -21,7 +21,7 @@ msgid "BMP"
 msgstr "PGB"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Bicubic picture resize:"
 msgstr "Redimensionnement d'image bicubique :"
