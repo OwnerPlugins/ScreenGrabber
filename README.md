@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Belfagor2005/ScreenGrabber">
-    <img src="https://img.shields.io/badge/Version-3.2-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-3.3-blue.svg" alt="Version">
   </a>
 
   <a href="https://www.gnu.org/licenses/gpl-3.0">

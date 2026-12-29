@@ -324,7 +324,7 @@ class GrabPreview(Screen):
 class sgrabberFilesScreen(Screen):
 
     skin = '''<screen name="sgrabberFilesScreen" position="center,center" size="1280,720" title="Screenshot Files" flags="wfNoBorder">
-                <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/ScreenGrabber/images/framesd.png" position="0,0" alphatest="blend" size="1280,720" scale="stretch" />
+                <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/ScreenGrabber/images/framesd.png" position="0,0" alphatest="off" size="1280,720" scale="stretch" />
                 <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/ScreenGrabber/images/slider.png" position="40,60" alphatest="blend" size="600,6"/>
                 <widget name="pixmap" position="682,126" size="550,350" zPosition="9" alphatest="blend" scale="stretch" />
                 <widget name="menu" position="42,72" size="600,500" scrollbarMode="showOnDemand" transparent="1" zPosition="2" font="Regular; 30" itemHeight="50" />
@@ -341,7 +341,7 @@ class sgrabberFilesScreen(Screen):
 
     if exists('/var/lib/dpkg/status'):
         skin = '''<screen name="sgrabberFilesScreen" position="center,center" size="1280,720" title="Screenshot Files" flags="wfNoBorder">
-                    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/ScreenGrabber/images/framesd.png" position="0,0" alphatest="blend" size="1280,720" scale="stretch" />
+                    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/ScreenGrabber/images/framesd.png" position="0,0" alphatest="off" size="1280,720" scale="stretch" />
                     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/ScreenGrabber/images/slider.png" position="40,60" alphatest="blend" size="600,6"/>
                     <widget name="pixmap" position="682,126" size="550,350" zPosition="9" alphatest="blend" scale="stretch" />
                     <widget name="menu" position="42,72" size="600,500" scrollbarMode="showOnDemand" transparent="1" zPosition="2" itemHeight="50" />
